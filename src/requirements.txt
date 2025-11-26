@@ -1,0 +1,5 @@
+easyocr>=1.7.1
+numpy>=1.24
+pillow>=10.0
+rapidfuzz>=3.0
+requests>=2.31
