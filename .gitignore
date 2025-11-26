@@ -1,0 +1,28 @@
+
+# Build artifacts
+# Logs & screenshots
+# Misc
+# Python cache
+# Question bank outputs
+# System/IDE
+# Virtual env
+*$py.class
+*.code-workspace
+*.egg-info/
+*.log
+*.py[cod]
+.DS_Store
+.idea/
+.venv/
+.vscode/
+ENV/
+Thumbs.db
+__pycache__/
+build/
+dist/
+logs/
+question_bank_custom.json
+screenshots/
+src/__pycache__/
+venv/
+题库/

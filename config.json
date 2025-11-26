@@ -1,0 +1,44 @@
+{
+  "llm_provider": "deepseek",
+  "api_key": "此处填写你的API",
+  "api_base_url": "https://api.deepseek.com/v1",
+  "model_name": "deepseek-chat",
+  "question_bank": {
+    "enabled": true,
+    "directory": "./题库",
+    "min_similarity": 0.78,
+    "custom_store": "./question_bank_custom.json",
+    "allow_updates": true
+  },
+  "adb_device": "",
+  "screenshot_path": "./screenshots/current.png",
+  "answer_positions": {
+    "option_a": {
+      "x": 222,
+      "y": 2194
+    },
+    "option_b": {
+      "x": 507,
+      "y": 2194
+    },
+    "option_c": {
+      "x": 742,
+      "y": 2194
+    },
+    "option_d": {
+      "x": 1010,
+      "y": 2194
+    }
+  },
+  "next_button": {
+    "x": 626,
+    "y": 2495
+  },
+  "retry_count": 2,
+  "delay_after_click": 0.5,
+  "delay_after_next": 0.5,
+  "save_history_screenshots": false,
+  "verbose_logging": false,
+  "check_completion": false,
+  "adb_path": "./adb_tools/adb"
+}
